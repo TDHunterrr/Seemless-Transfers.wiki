@@ -8,7 +8,6 @@
 * 🏠 **[Home](Home)**
 * 🏛️ **[Architecture & Protocol](Architecture)**
 * 🎮 **[Commands & Permissions](Commands-and-Permissions)**
-* 🌐 **[Hosting & Ports Setup](Hosting-and-Ports)**
 * ⚡ **[Connection Throttle Bypass](Connection-Throttle)**
 * ❓ **[FAQ & Troubleshooting](FAQ-and-Troubleshooting)**
 * ⚖️ **[License & Modpack Policy](License-and-Modpack-Policy)**
