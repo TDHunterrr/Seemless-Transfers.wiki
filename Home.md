@@ -14,7 +14,6 @@ Traditional Minecraft multi-server networks rely on centralized proxies like Bun
 With Minecraft 1.20.5+, Mojang introduced native client transfer packets (`ClientboundTransferPacket`). **Seemless Transfers** leverages this protocol combined with **client-side cryptographic cookie synchronization** and background **peer chunk preloading**, enabling:
 
 * 🎯 **Direct Server-to-Server Hops** — Teleport players straight between separate server instances without any proxy software.
-* 🌐 **100% Primary Port Transit** — Works seamlessly on shared hosting providers (Pterodactyl panels, PlayWithBao, Falix, etc.) where only a single game port (e.g. `25565` or `47466`) is open.
 * 📦 **Instant Arrival without Void Falling** — Destination chunks are preloaded into server memory before the player finishes handshaking, eliminating terrain-loading freezes.
 * 📐 **Pinpoint Decimal Coordinates & Rotation** — Control exact X, Y, Z coordinates plus pitch and yaw facing angles.
 * ⚡ **Zero-Throttle Engine** — Automatically resets and disables Paper's `settings.connection-throttle: 0`, preventing reconnection timeout kicks during fast hops.
