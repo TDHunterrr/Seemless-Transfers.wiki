@@ -29,7 +29,6 @@ Explore the detailed sections of this documentation:
 | :--- | :--- |
 | **[Architecture & Protocol](Architecture)** | How client cookies, Netty interceptors, and PeerBridge work internally. |
 | **[Commands & Permissions](Commands-and-Permissions)** | Command syntax, argument constraints, permissions, and command block usage. |
-| **[Hosting & Ports Setup](Hosting-and-Ports)** | Hosting guide: single-port shared hosts vs multi-node dedicated setups. |
 | **[Connection Throttle Bypass](Connection-Throttle)** | How Paper/Spigot throttle kicks are solved automatically. |
 | **[FAQ & Troubleshooting](FAQ-and-Troubleshooting)** | Solutions to common setup questions and edge cases. |
 | **[License & Modpack Policy](License-and-Modpack-Policy)** | Official terms, author attribution, and modpack restrictions. |
